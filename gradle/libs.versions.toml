@@ -1,6 +1,6 @@
 # Exact stable versions; update together against the published compatibility matrix.
 [versions]
-agp = "9.4.1"
+agp = "9.5.3"
 kotlin = "2.5.0"
 compose = "1.13.0"
 activity = "1.13.0"
