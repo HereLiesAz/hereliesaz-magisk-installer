@@ -1,0 +1,6 @@
+id=az_release_updater
+name=Az Release Updater
+version=0.1.0
+versionCode=1
+author=Az
+description=Install and update non-Play APKs from GitHub releases across an account's repositories.
