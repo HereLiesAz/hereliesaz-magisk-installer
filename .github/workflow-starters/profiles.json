@@ -98,5 +98,14 @@
     "artifact_name": "pwa",
     "build": "./gradlew :shared:desktopTest :shared:wasmJsBrowserDistribution -PenablePwa=true --no-daemon && python3 scripts/prepare-pwa.py && mkdir -p dist && (cd shared/build/dist/wasmJs/productionExecutable && zip -q -r \"../../../../../dist/pwa-$RELEASE_VERSION.zip\" .)",
     "artifact_path": "dist/pwa-*.zip"
+  },
+  "artifact-github-release": {
+    "tag_mode": "target-ref",
+    "release_name_prefix": "Az Release Updater",
+    "prerelease": false,
+    "build_command": "set -euo pipefail; version=\"${TARGET_REF_NAME#v}\"; module_version=\"$(sed -n 's/^version=//p' magisk-module/module.prop)\"; test \"$version\" = \"$module_version\"; mkdir -p release-assets; archive=\"release-assets/Az-Release-Updater-${version}.zip\"; (cd magisk-module && zip -q -r \"../$archive\" .); unzip -t \"$archive\" >/dev/null; unzip -Z1 \"$archive\" | grep -Fxq module.prop; unzip -Z1 \"$archive\" | grep -Fxq META-INF/com/google/android/update-binary",
+    "files": [
+      "release-assets/Az-Release-Updater-*.zip"
+    ]
   }
 }
