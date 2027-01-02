@@ -11,6 +11,7 @@ A grey unknown badge means no recorded outcome. No logs are stored in this READM
 
 | Workflow | Execution | Outcome |
 | --- | --- | --- |
+| Magisk Module Release | Central | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/1520977647?workflow=.github%2Fworkflows%2Fartifact-github-release.yml)](https://workflows.hereliesaz.workers.dev/outcome/1520977647?workflow=.github%2Fworkflows%2Fartifact-github-release.yml&view=run) |
 | Android and shared CI | Local | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/1520977647?workflow=.github%2Fworkflows%2Fci.yml)](https://workflows.hereliesaz.workers.dev/outcome/1520977647?workflow=.github%2Fworkflows%2Fci.yml&view=run) |
 
 <!-- central-workflow-outcomes:end -->

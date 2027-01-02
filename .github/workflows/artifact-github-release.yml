@@ -1,16 +1,16 @@
+# central-source-path: .github/workflows/artifact-github-release.yml
+# central-source-sha256: a831c436c98b7f36c9506d1f717841364546ca45640f1a59a0f15e91b4e9f3fa
+# This file intentionally contains no repository secrets.
+# central-run-tracker: HereLiesAz/workflows
 name: Magisk Module Release
-
 on:
   push:
     tags:
       - "v*"
 
-permissions:
-  contents: read
-
+permissions: {}
 jobs:
-  central-release:
+  hand-off:
     runs-on: ubuntu-latest
     steps:
-      - name: Hand off to centralized release publisher
-        run: echo "Packaging and GitHub Release publication are owned by HereLiesAz/workflows."
+      - run: echo "This workflow runs centrally in HereLiesAz/workflows."
